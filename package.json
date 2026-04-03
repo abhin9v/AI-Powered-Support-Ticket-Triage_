@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Monorepo root — run npm install in backend/ and frontend/.",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:test": "npm --prefix backend test"
+  }
+}
